@@ -8,7 +8,7 @@
 - 🎮 Riot Games API üzerine Türkçe bir League of Legends istatistik sitesi yazdım: **[Rift-showcase](https://github.com/Semiheren05/Rift-showcase)** · canlı: [rift.semiheren.com](https://rift.semiheren.com)
 - 🤖 Claude Code'un alt ajanlarının ne yaptığını piksel art bir ofiste canlı gösteren **[ajan-ofisi](https://github.com/Semiheren05/ajan-ofisi)**'ni geliştirdim (hook olayları, Server-Sent Events)
 - 🗓️ Freelance ilanlarında sık istenen türde bir proje olarak **[randevu-api](https://github.com/Semiheren05/randevu-api)**'yi geliştirdim: işletmeler için çok işletmeli online randevu sistemi
-- 📚 Her gün bir Java alıştırması yapıp testleriyle birlikte **[java-denemeler](https://github.com/Semiheren05/java-denemeler)**'e ekliyorum (şu an 41. gün: algoritmalar ve Big-O, eşzamanlılık ve virtual thread'ler, tasarım desenleri, reflection ile kendi doğrulama kütüphanem, Spring'siz mini DI kapsayıcısı, Dijkstra, kütüphanesiz JSON ayrıştırıcı, Bloom filtresi, refactoring katası, deadlock ve ReentrantLock, hız sınırlayıcı algoritmaları, saat dilimleri...)
+- 📚 Java'yı konu konu alıştırmalarla çalışıp testleriyle birlikte **[java-denemeler](https://github.com/Semiheren05/java-denemeler)**'e ekliyorum (şu an 41 alıştırma: algoritmalar ve Big-O, eşzamanlılık ve virtual thread'ler, tasarım desenleri, reflection ile kendi doğrulama kütüphanem, Spring'siz mini DI kapsayıcısı, Dijkstra, kütüphanesiz JSON ayrıştırıcı, Bloom filtresi, refactoring katası, deadlock ve ReentrantLock, hız sınırlayıcı algoritmaları, saat dilimleri...)
 - 🖥️ Projelerimi kendi Ubuntu ev sunucumda barındırıyorum (Docker, Nginx, Caddy)
 
 ## Teknolojiler
@@ -60,7 +60,7 @@ Kaynak kodu paylaşılmayan projelerimi (`-showcase` repoları) ekran görüntü
 | [ajan-ofisi](https://github.com/Semiheren05/ajan-ofisi) | Claude Code'un hook olaylarını kaydedip alt ajanları piksel art bir ofiste canlı gösteren panel: Server-Sent Events, commit sonrası yayın, demo modu, gece temizliği | Java 21, Spring Boot 3.5, PostgreSQL, Flyway, SSE, JavaScript (canvas), Testcontainers, Docker |
 | [site-api](https://github.com/Semiheren05/site-api) | Web sitemin backend'i: katmanlı mimari, etiketli ve aranabilir blog, portföy, JWT + dönen refresh token'lar, çerezsiz görüntülenme istatistikleri, hız sınırlı iletişim formu, N+1 testi, CI | Java 21, Spring Boot 3, PostgreSQL, Flyway, Testcontainers, Docker |
 | [randevu-api](https://github.com/Semiheren05/randevu-api) | Çok işletmeli online randevu sistemi: çalışan bazında boş saat hesabı, çifte rezervasyonu engelleyen PostgreSQL kısıtı, tatil ve izin günleri, hatırlatma e-postaları, Stripe ile online ödeme ve iade, müşteri yorumları | Java 21, Spring Boot 3, PostgreSQL, Flyway, Stripe, Testcontainers, Docker |
-| [java-denemeler](https://github.com/Semiheren05/java-denemeler) | Her gün bir Java alıştırması: her gün kendi paketinde, birim testleri ve "neler öğrendim" notlarıyla | Java 21, JUnit 5, Maven, GitHub Actions |
+| [java-denemeler](https://github.com/Semiheren05/java-denemeler) | Konu konu Java alıştırmaları: her biri kendi paketinde, birim testleri ve "neler öğrendim" notlarıyla | Java 21, JUnit 5, Maven, GitHub Actions |
 | [discord-bot](https://github.com/Semiheren05/discord-bot) | Discord moderasyon botu: ceza ve uyarı sistemi, destek talepleri, çekilişler, YouTube ve Kick duyuruları | Java 21, JDA, Gradle, GitHub Actions |
 | [C-Sharp](https://github.com/Semiheren05/C-Sharp) | Şifreli sohbet uygulaması | C#, Windows Forms |
 
