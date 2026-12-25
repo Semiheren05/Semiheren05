@@ -11,13 +11,61 @@
 - 📚 Java'yı konu konu alıştırmalarla çalışıp testleriyle birlikte **[java-denemeler](https://github.com/Semiheren05/java-denemeler)**'e ekliyorum (şu an 43 alıştırma: algoritmalar ve Big-O, eşzamanlılık ve virtual thread'ler, tasarım desenleri, reflection ile kendi doğrulama kütüphanem, Spring'siz mini DI kapsayıcısı, Dijkstra, kütüphanesiz JSON ayrıştırıcı, Bloom filtresi, refactoring katası, deadlock ve ReentrantLock, hız sınırlayıcı algoritmaları, saat dilimleri, kampanya ve indirim motoru, event sourcing...)
 - 🖥️ Projelerimi kendi Ubuntu ev sunucumda barındırıyorum (Docker, Nginx, Caddy)
 
-## Teknolojiler
+---
 
-**Backend:** Java 21 · Spring Boot · Spring Security (JWT) · Spring Data JPA / Hibernate · REST · OpenAPI · Thymeleaf · Server-Sent Events
-**Veri:** PostgreSQL · Flyway · SQL Server
-**Test:** JUnit 5 · Mockito · AssertJ · Testcontainers · Playwright
-**DevOps:** Docker · Docker Compose · GitHub Actions · Linux (Ubuntu) · Nginx · Git
-**Diğer:** Astro · Tailwind CSS · JDA (Discord botları) · C# / .NET (Windows Forms) · HTML · CSS · JavaScript
+## 🛠️ Teknoloji Yığını & Araçlar
+
+**Backend**
+![Java 21](https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security (JWT)](https://img.shields.io/badge/Spring%20Security%20%28JWT%29-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![REST](https://img.shields.io/badge/REST-0A7EA4?style=flat-square)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-5B8C00?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
+![Server-Sent Events](https://img.shields.io/badge/Server--Sent%20Events-4B5563?style=flat-square)
+
+**Veritabanı**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-A91D22?style=flat-square)
+
+**Test**
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-4B7F3A?style=flat-square)
+![AssertJ](https://img.shields.io/badge/AssertJ-B5533C?style=flat-square)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-1B7F8C?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+
+**DevOps**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1D63ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux (Ubuntu)](https://img.shields.io/badge/Linux%20%28Ubuntu%29-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Front-End & Diğer**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0E8FB3?style=flat-square&logo=tailwindcss&logoColor=white)
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square)
+![JDA](https://img.shields.io/badge/JDA-5865F2?style=flat-square)
+
+---
+
+## 📊 GitHub İstatistikleri
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Semiheren05&show_icons=true&rank_icon=github&hide=stars,contribs,issues&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="Semih Eren GitHub istatistikleri">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semiheren05&layout=compact&langs_count=6&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="En çok kullanılan diller">
+</p>
+
+---
 
 ## Vitrin
 
