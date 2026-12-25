@@ -3,7 +3,7 @@
 **Java ve Spring Boot** ile REST API'ler ve web siteleri geliştiriyor, bunları kendi Linux sunucumda yayınlıyorum.
 
 - 🌐 Kişisel sitem: **[semiheren.com](https://semiheren.com)**
-- 🛠️ Şu an üzerinde çalıştığım proje: **[site-api](https://github.com/Semiheren05/site-api)**
+- 🎮 Şu an üzerinde çalıştığım proje: **Botch & Sons**, Unity ile 4 kişilik co-op elektrikçi oyunu
 - 🎯 Sırada: Kafka ve Redis ile mikroservisler, Prometheus ve Grafana ile izleme
 
 ## 🖼️ Vitrin
