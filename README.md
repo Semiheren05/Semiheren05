@@ -67,33 +67,35 @@
 
 ---
 
-## Vitrin
-
-Kaynak kodu paylaşılmayan projelerimi (`-showcase` repoları) ekran görüntüleri, mimari şeması ve "neler öğrendim" notlarıyla anlatıyorum; ajan-ofisi açık kaynak.
+## 🖼️ Vitrin
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Semiheren05/portfolio-showcase"><img src="docs/vitrin/portfolio.jpg" width="400" height="225" alt="semiheren.com ana sayfası"></a><br>
-      <a href="https://github.com/Semiheren05/portfolio-showcase"><b>portfolio-showcase</b></a><br>
-      <sub>Kişisel sitem ve admin paneli: Boot'suz Spring 7, JDBC, JWT + iki adımlı doğrulama, Astro</sub>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/portfolio-showcase"><img src="docs/vitrin/portfolio.jpg" width="100%" alt="semiheren.com ana sayfası"></a><br><br>
+      <b>semiheren.com</b><br>
+      Kişisel sitem ve admin paneli<br>
+      <a href="https://semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/portfolio-showcase">Proje detayı</a>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Semiheren05/kurumsal-site-showcase"><img src="docs/vitrin/kurumsal-site.jpg" width="400" height="225" alt="KLC Güneş Enerjisi kurumsal sitesi"></a><br>
-      <a href="https://github.com/Semiheren05/kurumsal-site-showcase"><b>kurumsal-site-showcase</b></a><br>
-      <sub>Panelden yönetilen kurumsal site: Spring Boot 3.5, Thymeleaf, roller, medya kütüphanesi · <a href="https://klcenerjiinsaat.com/">klcenerjiinsaat.com</a></sub>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/kurumsal-site-showcase"><img src="docs/vitrin/kurumsal-site.jpg" width="100%" alt="KLC Güneş Enerjisi kurumsal sitesi"></a><br><br>
+      <b>KLC Güneş Enerjisi</b><br>
+      Yönetim panelli kurumsal site<br>
+      <a href="https://klcenerjiinsaat.com/">Canlı site</a> · <a href="https://github.com/Semiheren05/kurumsal-site-showcase">Proje detayı</a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Semiheren05/Rift-showcase"><img src="docs/vitrin/rift.png" width="400" height="225" alt="Rift: League of Legends istatistik sitesi"></a><br>
-      <a href="https://github.com/Semiheren05/Rift-showcase"><b>Rift-showcase</b></a><br>
-      <sub>League of Legends istatistik sitesi: Riot API, kayan pencere rate limiter, tilt ve duo analizi · <a href="https://rift.semiheren.com">rift.semiheren.com</a></sub>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/Rift-showcase"><img src="docs/vitrin/rift.png" width="100%" alt="Rift: League of Legends istatistik sitesi"></a><br><br>
+      <b>Rift</b><br>
+      League of Legends istatistik sitesi<br>
+      <a href="https://rift.semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/Rift-showcase">Proje detayı</a>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Semiheren05/ajan-ofisi"><img src="docs/vitrin/ajan-ofisi.png" width="400" height="225" alt="Ajan Ofisi: piksel art ofiste çalışan alt ajanlar"></a><br>
-      <a href="https://github.com/Semiheren05/ajan-ofisi"><b>ajan-ofisi</b></a><br>
-      <sub>Claude Code alt ajanlarını piksel art ofiste canlı izleme: Spring Boot, SSE, PostgreSQL, canvas</sub>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/ajan-ofisi"><img src="docs/vitrin/ajan-ofisi.png" width="100%" alt="Ajan Ofisi: piksel art ofiste çalışan alt ajanlar"></a><br><br>
+      <b>Ajan Ofisi</b><br>
+      Claude Code alt ajanlarını canlı izleme paneli<br>
+      <a href="https://github.com/Semiheren05/ajan-ofisi">Kaynak kod</a>
     </td>
   </tr>
 </table>
