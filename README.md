@@ -1,62 +1,118 @@
 # Merhaba, ben Semih 👋
 
-**Java ve Spring Boot** ile REST API'ler geliştiriyor, bunları kendi Linux sunucumda çalıştırıyorum. Kişisel sitem: **[semiheren.com](https://semiheren.com)**
+**Java ve Spring Boot** ile REST API'ler ve web siteleri geliştiriyor, bunları kendi Linux sunucumda yayınlıyorum.
 
-- 🛠️ Şu an kişisel web sitemin backend'i olan **[site-api](https://github.com/Semiheren05/site-api)** üzerinde çalışıyorum
-- 🌐 Portfolyo sitem semiheren.com'u ve admin panelini Spring Boot kullanmadan, Spring Framework ile yazdım: **[portfolio-showcase](https://github.com/Semiheren05/portfolio-showcase)**
-- 🏢 Bir güneş enerjisi firması için yönetim panelli kurumsal site geliştirdim: **[kurumsal-site-showcase](https://github.com/Semiheren05/kurumsal-site-showcase)** · canlı: [klcenerjiinsaat.com](https://klcenerjiinsaat.com/)
-- 🎮 Riot Games API üzerine Türkçe bir League of Legends istatistik sitesi yazdım: **[Rift-showcase](https://github.com/Semiheren05/Rift-showcase)** · canlı: [rift.semiheren.com](https://rift.semiheren.com)
-- 🤖 Claude Code'un alt ajanlarının ne yaptığını piksel art bir ofiste canlı gösteren **[ajan-ofisi](https://github.com/Semiheren05/ajan-ofisi)**'ni geliştirdim (hook olayları, Server-Sent Events)
-- 🗓️ Freelance ilanlarında sık istenen türde bir proje olarak **[randevu-api](https://github.com/Semiheren05/randevu-api)**'yi geliştirdim: işletmeler için çok işletmeli online randevu sistemi
-- 📚 Java'yı konu konu alıştırmalarla çalışıp testleriyle birlikte **[java-denemeler](https://github.com/Semiheren05/java-denemeler)**'e ekliyorum (şu an 43 alıştırma: algoritmalar ve Big-O, eşzamanlılık ve virtual thread'ler, tasarım desenleri, reflection ile kendi doğrulama kütüphanem, Spring'siz mini DI kapsayıcısı, Dijkstra, kütüphanesiz JSON ayrıştırıcı, Bloom filtresi, refactoring katası, deadlock ve ReentrantLock, hız sınırlayıcı algoritmaları, saat dilimleri, kampanya ve indirim motoru, event sourcing...)
-- 🖥️ Projelerimi kendi Ubuntu ev sunucumda barındırıyorum (Docker, Nginx, Caddy)
+- 🌐 Kişisel sitem: **[semiheren.com](https://semiheren.com)**
+- 🛠️ Şu an üzerinde çalıştığım proje: **[site-api](https://github.com/Semiheren05/site-api)**
+- 🎯 Sırada: Kafka ve Redis ile mikroservisler, Prometheus ve Grafana ile izleme
 
----
+## 🖼️ Vitrin
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/portfolio-showcase"><img src="docs/vitrin/portfolio.jpg" width="100%" alt="semiheren.com ana sayfası"></a><br>
+      <b>semiheren.com</b><br>
+      Kişisel sitem ve admin paneli<br>
+      <sub>Spring Framework 7 · PostgreSQL · Astro</sub><br>
+      <a href="https://semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/portfolio-showcase">Proje detayı</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/kurumsal-site-showcase"><img src="docs/vitrin/kurumsal-site.jpg" width="100%" alt="KLC Güneş Enerjisi kurumsal sitesi"></a><br>
+      <b>KLC Güneş Enerjisi</b><br>
+      Yönetim panelli kurumsal site<br>
+      <sub>Spring Boot · Thymeleaf · PostgreSQL</sub><br>
+      <a href="https://klcenerjiinsaat.com/">Canlı site</a> · <a href="https://github.com/Semiheren05/kurumsal-site-showcase">Proje detayı</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/Rift-showcase"><img src="docs/vitrin/rift.png" width="100%" alt="Rift: League of Legends istatistik sitesi"></a><br>
+      <b>Rift</b><br>
+      League of Legends istatistik sitesi<br>
+      <sub>Spring Boot · Riot Games API · PostgreSQL</sub><br>
+      <a href="https://rift.semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/Rift-showcase">Proje detayı</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Semiheren05/ajan-ofisi"><img src="docs/vitrin/ajan-ofisi.png" width="100%" alt="Ajan Ofisi: piksel art ofiste çalışan alt ajanlar"></a><br>
+      <b>Ajan Ofisi</b><br>
+      Claude Code alt ajanlarını canlı izleme paneli<br>
+      <sub>Spring Boot · Server-Sent Events · PostgreSQL</sub><br>
+      <a href="https://github.com/Semiheren05/ajan-ofisi">Kaynak kod</a>
+    </td>
+  </tr>
+</table>
+
+## 📦 Diğer projeler
+
+| Proje | Ne yapıyor | Teknolojiler |
+|---|---|---|
+| **[site-api](https://github.com/Semiheren05/site-api)** | Web sitemin backend'i: blog, portföy, JWT ile giriş | Spring Boot, PostgreSQL, Docker |
+| **[randevu-api](https://github.com/Semiheren05/randevu-api)** | İşletmeler için online randevu ve ödeme sistemi | Spring Boot, PostgreSQL, Stripe |
+| **[java-denemeler](https://github.com/Semiheren05/java-denemeler)** | Konu konu, testli 43 Java alıştırması | Java 21, JUnit 5, Maven |
+| **[discord-bot](https://github.com/Semiheren05/discord-bot)** | Moderasyon, destek talebi ve duyuru botu | Java 21, JDA, Gradle |
+| **[C-Sharp](https://github.com/Semiheren05/C-Sharp)** | Şifreli sohbet uygulaması | C#, Windows Forms |
 
 ## 🛠️ Teknoloji Yığını & Araçlar
 
-**Backend**
-![Java 21](https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security (JWT)](https://img.shields.io/badge/Spring%20Security%20%28JWT%29-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![REST](https://img.shields.io/badge/REST-0A7EA4?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-5B8C00?style=flat-square&logo=openapiinitiative&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
-![Server-Sent Events](https://img.shields.io/badge/Server--Sent%20Events-4B5563?style=flat-square)
-
-**Veritabanı**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-A91D22?style=flat-square)
-
-**Test**
-![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-4B7F3A?style=flat-square)
-![AssertJ](https://img.shields.io/badge/AssertJ-B5533C?style=flat-square)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-1B7F8C?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-
-**DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1D63ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux (Ubuntu)](https://img.shields.io/badge/Linux%20%28Ubuntu%29-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Front-End & Diğer**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0E8FB3?style=flat-square&logo=tailwindcss&logoColor=white)
-![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square)
-![JDA](https://img.shields.io/badge/JDA-5865F2?style=flat-square)
-
----
+<table>
+  <tr>
+    <td width="150"><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java 21">
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
+      <img src="https://img.shields.io/badge/Spring%20Security%20%28JWT%29-6DB33F?style=flat-square&amp;logo=springsecurity&amp;logoColor=white" alt="Spring Security (JWT)">
+      <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&amp;logo=spring&amp;logoColor=white" alt="Spring Data JPA">
+      <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&amp;logo=hibernate&amp;logoColor=white" alt="Hibernate">
+      <img src="https://img.shields.io/badge/REST-0A7EA4?style=flat-square" alt="REST">
+      <img src="https://img.shields.io/badge/OpenAPI-5B8C00?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" alt="OpenAPI">
+      <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf">
+      <img src="https://img.shields.io/badge/Server--Sent%20Events-4B5563?style=flat-square" alt="Server-Sent Events">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Veritabanı</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&amp;logo=flyway&amp;logoColor=white" alt="Flyway">
+      <img src="https://img.shields.io/badge/SQL%20Server-A91D22?style=flat-square" alt="SQL Server">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Test</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white" alt="JUnit 5">
+      <img src="https://img.shields.io/badge/Mockito-4B7F3A?style=flat-square" alt="Mockito">
+      <img src="https://img.shields.io/badge/AssertJ-B5533C?style=flat-square" alt="AssertJ">
+      <img src="https://img.shields.io/badge/Testcontainers-1B7F8C?style=flat-square" alt="Testcontainers">
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Docker%20Compose-1D63ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker Compose">
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+      <img src="https://img.shields.io/badge/Linux%20%28Ubuntu%29-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Linux (Ubuntu)">
+      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&amp;logo=nginx&amp;logoColor=white" alt="Nginx">
+      <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&amp;logo=caddy&amp;logoColor=white" alt="Caddy">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
+    </td>
+  </tr>
+  <tr>
+    <td width="150"><b>Front-End &amp; Diğer</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Astro">
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-0E8FB3?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square" alt="C# / .NET">
+      <img src="https://img.shields.io/badge/JDA-5865F2?style=flat-square" alt="JDA">
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub İstatistikleri
 
@@ -64,56 +120,3 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Semiheren05&show_icons=true&rank_icon=github&hide=stars,contribs,issues&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="Semih Eren GitHub istatistikleri">
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semiheren05&layout=compact&langs_count=6&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="En çok kullanılan diller">
 </p>
-
----
-
-## 🖼️ Vitrin
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Semiheren05/portfolio-showcase"><img src="docs/vitrin/portfolio.jpg" width="100%" alt="semiheren.com ana sayfası"></a><br><br>
-      <b>semiheren.com</b><br>
-      Kişisel sitem ve admin paneli<br>
-      <a href="https://semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/portfolio-showcase">Proje detayı</a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Semiheren05/kurumsal-site-showcase"><img src="docs/vitrin/kurumsal-site.jpg" width="100%" alt="KLC Güneş Enerjisi kurumsal sitesi"></a><br><br>
-      <b>KLC Güneş Enerjisi</b><br>
-      Yönetim panelli kurumsal site<br>
-      <a href="https://klcenerjiinsaat.com/">Canlı site</a> · <a href="https://github.com/Semiheren05/kurumsal-site-showcase">Proje detayı</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Semiheren05/Rift-showcase"><img src="docs/vitrin/rift.png" width="100%" alt="Rift: League of Legends istatistik sitesi"></a><br><br>
-      <b>Rift</b><br>
-      League of Legends istatistik sitesi<br>
-      <a href="https://rift.semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/Rift-showcase">Proje detayı</a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Semiheren05/ajan-ofisi"><img src="docs/vitrin/ajan-ofisi.png" width="100%" alt="Ajan Ofisi: piksel art ofiste çalışan alt ajanlar"></a><br><br>
-      <b>Ajan Ofisi</b><br>
-      Claude Code alt ajanlarını canlı izleme paneli<br>
-      <a href="https://github.com/Semiheren05/ajan-ofisi">Kaynak kod</a>
-    </td>
-  </tr>
-</table>
-
-## Öne çıkan projeler
-
-| Proje | Ne yapıyor | Teknolojiler |
-|---|---|---|
-| [portfolio-showcase](https://github.com/Semiheren05/portfolio-showcase) | Kişisel sitem [semiheren.com](https://semiheren.com) ve admin paneli: Spring Boot olmadan elle kurulan Spring, düz SQL, JWT + kütüphanesiz TOTP, çerezsiz istatistikler, Telegram bildirimleri, kendi sunucumda yayın (kodsuz vitrin) | Java 17, Spring Framework 7, Spring Security 7, PostgreSQL, Flyway, Astro, Testcontainers, Playwright |
-| [kurumsal-site-showcase](https://github.com/Semiheren05/kurumsal-site-showcase) | Güneş enerjisi firması için kurumsal site ve yönetim paneli ([klcenerjiinsaat.com](https://klcenerjiinsaat.com/)): panelden yönetilen içerik, Türkçe/İngilizce, projeler haritası, medya kütüphanesi, roller (kodsuz vitrin) | Java 21, Spring Boot 3.5, Thymeleaf, PostgreSQL, Flyway, Docker, Caddy |
-| [Rift-showcase](https://github.com/Semiheren05/Rift-showcase) | Türkçe League of Legends istatistik sitesi ([rift.semiheren.com](https://rift.semiheren.com)): maç geçmişi, canlı oyun, oturum ve tilt analizi, duo sinerjisi, arkadaş ligleri, maçın kırılma anı; iki pencereli rate limiter, her maçı bir kez çekip `jsonb` saklama, Discord/Telegram bildirimleri (kodsuz vitrin) | Java 21, Spring Boot 3.5, Thymeleaf, PostgreSQL, Flyway, Riot Games API, Docker, Nginx |
-| [ajan-ofisi](https://github.com/Semiheren05/ajan-ofisi) | Claude Code'un hook olaylarını kaydedip alt ajanları piksel art bir ofiste canlı gösteren panel: Server-Sent Events, commit sonrası yayın, demo modu, gece temizliği | Java 21, Spring Boot 3.5, PostgreSQL, Flyway, SSE, JavaScript (canvas), Testcontainers, Docker |
-| [site-api](https://github.com/Semiheren05/site-api) | Web sitemin backend'i: katmanlı mimari, etiketli ve aranabilir blog, portföy, JWT + dönen refresh token'lar, çerezsiz görüntülenme istatistikleri, hız sınırlı iletişim formu, N+1 testi, CI | Java 21, Spring Boot 3, PostgreSQL, Flyway, Testcontainers, Docker |
-| [randevu-api](https://github.com/Semiheren05/randevu-api) | Çok işletmeli online randevu sistemi: çalışan bazında boş saat hesabı, çifte rezervasyonu engelleyen PostgreSQL kısıtı, tatil ve izin günleri, hatırlatma e-postaları, Stripe ile online ödeme ve iade, müşteri yorumları | Java 21, Spring Boot 3, PostgreSQL, Flyway, Stripe, Testcontainers, Docker |
-| [java-denemeler](https://github.com/Semiheren05/java-denemeler) | Konu konu Java alıştırmaları: her biri kendi paketinde, birim testleri ve "neler öğrendim" notlarıyla | Java 21, JUnit 5, Maven, GitHub Actions |
-| [discord-bot](https://github.com/Semiheren05/discord-bot) | Discord moderasyon botu: ceza ve uyarı sistemi, destek talepleri, çekilişler, YouTube ve Kick duyuruları | Java 21, JDA, Gradle, GitHub Actions |
-| [C-Sharp](https://github.com/Semiheren05/C-Sharp) | Şifreli sohbet uygulaması | C#, Windows Forms |
-
-## Sırada
-
-Kafka ve Redis ile olay tabanlı mikroservisler; Prometheus ve Grafana ile izleme.
