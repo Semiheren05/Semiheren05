@@ -118,6 +118,6 @@
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Semiheren05&show_icons=true&rank_icon=github&hide=stars,contribs,issues&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="Semih Eren GitHub istatistikleri">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semiheren05&layout=compact&langs_count=6&theme=tokyonight&bg_color=00000000&hide_border=true&locale=tr" alt="En çok kullanılan diller">
+  <img width="400" src="docs/istatistik/ozet.svg" alt="Son 1 yılın GitHub özeti: katkı, commit, aktif gün ve repo sayısı">
+  <img width="400" src="docs/istatistik/diller.svg" alt="En çok kullanılan diller">
 </p>
