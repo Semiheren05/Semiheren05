@@ -34,11 +34,11 @@
       <a href="https://rift.semiheren.com">Canlı site</a> · <a href="https://github.com/Semiheren05/Rift-showcase">Proje detayı</a>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Semiheren05/ajan-ofisi"><img src="docs/vitrin/ajan-ofisi.png" width="100%" alt="Ajan Ofisi: piksel art ofiste çalışan alt ajanlar"></a><br>
-      <b>Ajan Ofisi</b><br>
-      Claude Code alt ajanlarını canlı izleme paneli<br>
-      <sub>Spring Boot · Server-Sent Events · PostgreSQL</sub><br>
-      <a href="https://github.com/Semiheren05/ajan-ofisi">Kaynak kod</a>
+      <a href="https://github.com/Semiheren05/nabiz"><img src="docs/vitrin/nabiz.png" width="100%" alt="Nabız ana ekranı: internet gecikmesi, ekran kartı ve işlemci göstergeleri"></a><br>
+      <b>Nabız</b><br>
+      İnternet, sıcaklık ve FPS'i canlı gösteren Windows programı<br>
+      <sub>C# · .NET 10 · WPF</sub><br>
+      <a href="https://github.com/Semiheren05/nabiz/releases/latest">İndir</a> · <a href="https://github.com/Semiheren05/nabiz">Kaynak kod</a>
     </td>
   </tr>
 </table>
@@ -49,6 +49,7 @@
 |---|---|---|
 | **[site-api](https://github.com/Semiheren05/site-api)** | Web sitemin backend'i: blog, portföy, JWT ile giriş | Spring Boot, PostgreSQL, Docker |
 | **[randevu-api](https://github.com/Semiheren05/randevu-api)** | İşletmeler için online randevu ve ödeme sistemi | Spring Boot, PostgreSQL, Stripe |
+| **[ajan-ofisi](https://github.com/Semiheren05/ajan-ofisi)** | Claude Code alt ajanlarını canlı izleme paneli | Spring Boot, Server-Sent Events, PostgreSQL |
 | **[java-denemeler](https://github.com/Semiheren05/java-denemeler)** | Konu konu, testli 43 Java alıştırması | Java 21, JUnit 5, Maven |
 | **[discord-bot](https://github.com/Semiheren05/discord-bot)** | Moderasyon, destek talebi ve duyuru botu | Java 21, JDA, Gradle |
 | **[C-Sharp](https://github.com/Semiheren05/C-Sharp)** | Şifreli sohbet uygulaması | C#, Windows Forms |
