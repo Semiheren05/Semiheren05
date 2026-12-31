@@ -1,0 +1,39 @@
+name: İstatistik kartları
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # her gün 06:23 (Türkiye)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/istatistik.py
+      - .github/workflows/istatistik.yml
+
+permissions:
+  contents: write
+
+concurrency: istatistik
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Kartları üret
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/istatistik.py
+      - name: Değişiklik varsa kaydet
+        run: |
+          git add docs/istatistik
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "istatistik kartlarını güncelle"
+          git pull --rebase origin main
+          git push
