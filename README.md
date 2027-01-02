@@ -118,6 +118,7 @@
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img width="400" src="docs/istatistik/ozet.svg" alt="Son 1 yılın GitHub özeti: katkı, commit, aktif gün ve repo sayısı">
-  <img width="400" src="docs/istatistik/diller.svg" alt="En çok kullanılan diller">
+  <img width="49%" src="docs/istatistik/bu-yil.svg" alt="Bu yılın GitHub özeti">
+  <img width="49%" src="docs/istatistik/gecen-yil.svg" alt="Geçen yılın GitHub özeti">
+  <img width="49%" src="docs/istatistik/diller.svg" alt="En çok kullanılan diller">
 </p>
