@@ -119,6 +119,5 @@
 
 <p align="center">
   <img width="49%" src="docs/istatistik/bu-yil.svg" alt="Bu yılın GitHub özeti">
-  <img width="49%" src="docs/istatistik/gecen-yil.svg" alt="Geçen yılın GitHub özeti">
   <img width="49%" src="docs/istatistik/diller.svg" alt="En çok kullanılan diller">
 </p>

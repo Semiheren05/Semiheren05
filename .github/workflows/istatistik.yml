@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths:
+      - README.md
       - scripts/istatistik.py
       - .github/workflows/istatistik.yml
 
@@ -27,7 +28,7 @@ jobs:
         run: python3 scripts/istatistik.py
       - name: Değişiklik varsa kaydet
         run: |
-          git add docs/istatistik
+          git add docs/istatistik .github/README.md
           if git diff --cached --quiet; then
             echo "Değişiklik yok"
             exit 0
