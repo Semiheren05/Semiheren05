@@ -1,9 +1,7 @@
-"""GitHub istatistiklerini çekip docs/istatistik klasörüne SVG kartlar yazar:
-bu yıl, geçen yıl ve en çok kullanılan diller.
+"""GitHub istatistiklerini çekip docs/istatistik klasörüne SVG kartlar yazar.
 
-Profilde README.md, repo sayfasında .github/README.md görünür. İkincisi elle
-düzenlenmez: README.md'den üretilir, tek farkı geçen yılın kartını da içermesidir.
-
+bu-yil.svg ve diller.svg profilde görünür. Her yılın kartı ayrıca <yıl>.svg
+olarak saklanır ve docs/istatistik/README.md sayfasında listelenir.
 Yalnızca herkese açık veriler kullanılır, ek paket gerekmez.
 """
 import json
@@ -14,9 +12,8 @@ from html import escape
 from pathlib import Path
 
 KULLANICI = "Semiheren05"
-KOK = Path(__file__).resolve().parent.parent
-KLASOR = KOK / "docs" / "istatistik"
-BU_YIL_KARTI = '  <img width="49%" src="docs/istatistik/bu-yil.svg" alt="Bu yılın GitHub özeti">\n'
+KLASOR = Path(__file__).resolve().parent.parent / "docs" / "istatistik"
+ILK_YIL = 2026
 DIL_SAYISI = 6
 TURKIYE = timezone(timedelta(hours=3))
 
@@ -152,26 +149,30 @@ def dil_karti(diller):
     return kart("En çok kullanılan diller", "\n".join(parcalar))
 
 
-def repo_sayfasini_yaz():
-    metin = (KOK / "README.md").read_text(encoding="utf-8")
-    if BU_YIL_KARTI not in metin:
-        raise SystemExit("README.md içinde bu yılın kartı bulunamadı")
-    gecen = BU_YIL_KARTI.replace("bu-yil.svg", "gecen-yil.svg").replace("Bu yılın", "Geçen yılın")
-    metin = metin.replace(BU_YIL_KARTI, BU_YIL_KARTI + gecen).replace('src="docs/', 'src="../docs/')
-    not_satiri = "<!-- README.md'den otomatik üretilir, elle düzenleme. -->\n"
-    (KOK / ".github" / "README.md").write_text(not_satiri + metin, encoding="utf-8")
+def sayfa(yillar):
+    satirlar = [
+        "<!-- scripts/istatistik.py tarafından üretilir, elle düzenleme. -->",
+        "# 📊 GitHub İstatistikleri",
+        "",
+        "<p>",
+        *(f'  <img width="49%" src="{yil}.svg" alt="{yil} GitHub özeti">' for yil in yillar),
+        "</p>",
+        "",
+        f"[← Profile dön](https://github.com/{KULLANICI})",
+        "",
+    ]
+    return "\n".join(satirlar)
 
 
 def main():
-    repo_sayfasini_yaz()
     bu_yil = datetime.now(TURKIYE).year
-    kartlar = {
-        "bu-yil.svg": yil_karti(bu_yil, yil_ozeti(bu_yil)),
-        "gecen-yil.svg": yil_karti(bu_yil - 1, yil_ozeti(bu_yil - 1)),
-        "diller.svg": dil_karti(dilleri_topla()),
-    }
+    yillar = range(bu_yil, ILK_YIL - 1, -1)
+    dosyalar = {f"{yil}.svg": yil_karti(yil, yil_ozeti(yil)) for yil in yillar}
+    dosyalar["bu-yil.svg"] = dosyalar[f"{bu_yil}.svg"]
+    dosyalar["diller.svg"] = dil_karti(dilleri_topla())
+    dosyalar["README.md"] = sayfa(yillar)
     KLASOR.mkdir(parents=True, exist_ok=True)
-    for ad, icerik in kartlar.items():
+    for ad, icerik in dosyalar.items():
         (KLASOR / ad).write_text(icerik, encoding="utf-8")
 
 

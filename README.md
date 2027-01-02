@@ -121,3 +121,5 @@
   <img width="49%" src="docs/istatistik/bu-yil.svg" alt="Bu yılın GitHub özeti">
   <img width="49%" src="docs/istatistik/diller.svg" alt="En çok kullanılan diller">
 </p>
+
+<p align="center"><a href="docs/istatistik/README.md">2026 ve tüm yıllar</a></p>
