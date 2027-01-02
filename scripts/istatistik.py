@@ -1,30 +1,40 @@
-"""GitHub istatistiklerini çekip docs/istatistik klasörüne iki SVG kart yazar.
+"""GitHub istatistiklerini çekip docs/istatistik klasörüne SVG kartlar yazar:
+bu yıl, geçen yıl ve en çok kullanılan diller.
 
 Yalnızca herkese açık veriler kullanılır, ek paket gerekmez.
 """
 import json
 import os
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
 
 KULLANICI = "Semiheren05"
 KLASOR = Path(__file__).resolve().parent.parent / "docs" / "istatistik"
 DIL_SAYISI = 6
+TURKIYE = timezone(timedelta(hours=3))
 
-SORGU = """
-query($login: String!, $after: String) {
+YIL_SORGUSU = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $from, to: $to) {
       totalCommitContributions
+      totalRepositoryContributions
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { contributionCount } }
+        weeks { contributionDays { date contributionCount } }
       }
     }
+  }
+}
+"""
+
+DIL_SORGUSU = """
+query($login: String!, $after: String) {
+  user(login: $login) {
     repositories(first: 100, after: $after, ownerAffiliations: OWNER,
                  isFork: false, privacy: PUBLIC) {
-      totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
         name
@@ -41,8 +51,8 @@ ARKA, CERCEVE, BASLIK, YAZI, DEGER = "#1a1b26", "#2f334d", "#70a5fd", "#a9b1d6",
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 
 
-def sorgula(after=None):
-    govde = json.dumps({"query": SORGU, "variables": {"login": KULLANICI, "after": after}})
+def sorgula(sorgu, **degiskenler):
+    govde = json.dumps({"query": sorgu, "variables": {"login": KULLANICI, **degiskenler}})
     istek = urllib.request.Request(
         "https://api.github.com/graphql",
         data=govde.encode(),
@@ -58,24 +68,33 @@ def sorgula(after=None):
     return sonuc["data"]["user"]
 
 
-def verileri_topla():
-    kullanici = sorgula()
-    depolar = list(kullanici["repositories"]["nodes"])
-    sayfa = kullanici["repositories"]["pageInfo"]
-    while sayfa["hasNextPage"]:
-        ek = sorgula(sayfa["endCursor"])["repositories"]
-        depolar += ek["nodes"]
-        sayfa = ek["pageInfo"]
-
-    katki = kullanici["contributionsCollection"]
+def yil_ozeti(yil):
+    katki = sorgula(
+        YIL_SORGUSU, **{"from": f"{yil}-01-01T00:00:00Z", "to": f"{yil}-12-31T23:59:59Z"}
+    )["contributionsCollection"]
     takvim = katki["contributionCalendar"]
-    gunler = [g["contributionCount"] for h in takvim["weeks"] for g in h["contributionDays"]]
-    ozet = [
+    gunler = [
+        g["contributionCount"]
+        for h in takvim["weeks"]
+        for g in h["contributionDays"]
+        if g["date"].startswith(str(yil))
+    ]
+    return [
         ("Toplam katkı", takvim["totalContributions"]),
         ("Commit", katki["totalCommitContributions"]),
         ("Aktif gün", sum(1 for g in gunler if g)),
-        ("Herkese açık repo", kullanici["repositories"]["totalCount"]),
+        ("Yeni repo", katki["totalRepositoryContributions"]),
     ]
+
+
+def dilleri_topla():
+    depolar, after = [], None
+    while True:
+        sayfa = sorgula(DIL_SORGUSU, after=after)["repositories"]
+        depolar += sayfa["nodes"]
+        if not sayfa["pageInfo"]["hasNextPage"]:
+            break
+        after = sayfa["pageInfo"]["endCursor"]
 
     diller = {}
     for depo in depolar:
@@ -85,7 +104,7 @@ def verileri_topla():
             ad = kenar["node"]["name"]
             boyut, _ = diller.get(ad, (0, None))
             diller[ad] = (boyut + kenar["size"], kenar["node"]["color"] or "#8b949e")
-    return ozet, diller
+    return diller
 
 
 def kart(baslik, icerik, genislik=400, yukseklik=170):
@@ -101,13 +120,13 @@ def sayi(n):
     return f"{n:,}".replace(",", ".")
 
 
-def ozet_karti(ozet):
+def yil_karti(yil, ozet):
     parcalar = []
     for i, (ad, deger) in enumerate(ozet):
         x, y = 24 + (i % 2) * 185, 80 + (i // 2) * 56
         parcalar.append(f'<text x="{x}" y="{y}" font-size="24" font-weight="700" fill="{DEGER}">{sayi(deger)}</text>')
         parcalar.append(f'<text x="{x}" y="{y + 19}" font-size="13" fill="{YAZI}">{escape(ad)}</text>')
-    return kart("Son 1 yılda GitHub", "\n".join(parcalar))
+    return kart(str(yil), "\n".join(parcalar))
 
 
 def dil_karti(diller):
@@ -129,10 +148,15 @@ def dil_karti(diller):
 
 
 def main():
-    ozet, diller = verileri_topla()
+    bu_yil = datetime.now(TURKIYE).year
+    kartlar = {
+        "bu-yil.svg": yil_karti(bu_yil, yil_ozeti(bu_yil)),
+        "gecen-yil.svg": yil_karti(bu_yil - 1, yil_ozeti(bu_yil - 1)),
+        "diller.svg": dil_karti(dilleri_topla()),
+    }
     KLASOR.mkdir(parents=True, exist_ok=True)
-    (KLASOR / "ozet.svg").write_text(ozet_karti(ozet), encoding="utf-8")
-    (KLASOR / "diller.svg").write_text(dil_karti(diller), encoding="utf-8")
+    for ad, icerik in kartlar.items():
+        (KLASOR / ad).write_text(icerik, encoding="utf-8")
 
 
 if __name__ == "__main__":
